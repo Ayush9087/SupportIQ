@@ -1,0 +1,17 @@
+**
+!package.json
+!package-lock.json
+!vite.config.js
+!index.html
+!frontend/
+!frontend/**
+!public/
+!public/**
+!requirements*.txt
+!backend/
+!backend/*.py
+!supabase/
+!supabase/schema.sql
+**/.env*
+**/__pycache__/
+**/*.sqlite*

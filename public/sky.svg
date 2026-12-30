@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" preserveAspectRatio="none">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d7eaff"/><stop offset=".7" stop-color="#eef7ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="white" stop-opacity=".96"/><stop offset="1" stop-color="white" stop-opacity=".12"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#fafdff"/><stop offset="1" stop-color="#fafdff" stop-opacity="0"/></radialGradient>
+</defs>
+<path fill="url(#bg)" d="M0 0h1400v420H0Z"/><ellipse cx="686" cy="209" rx="700" ry="266" fill="url(#sun)"/>
+<g fill="url(#mist)">
+<path d="M0 109Q25 87 67 102C87 48 195 44 213 115Q260 101 290 143Q354 124 432 176H0Z"/>
+<path d="M1400 52q-117-15-141 73-67-9-93 34-31-16-69 19-65-5-90 24h393Z"/>
+<path d="M0 167q30-29 93 1 75-14 103 31 59-10 90 31 82-11 140 47H0Z"/>
+<path d="M1400 147q-44-12-105 63-41-16-84 22-47-1-78 25-68-21-118 37h385Z"/>
+</g>
+<g fill="none" stroke="#759cd1" stroke-width="2" stroke-linecap="round" opacity=".62"><path d="M264 68q11 1 14 8 3-8 14-10M310 59q7 0 10 5 2-6 9-7M1120 99q7 0 11 5 4-8 14-8"/></g></svg>
